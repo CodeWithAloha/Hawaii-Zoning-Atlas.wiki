@@ -8,22 +8,22 @@ These meetings are working sessions: we spend a few minutes at the beginning ori
 
 We welcome volunteers with and without technical skills. Below are our 4 areas of activity, with descriptions of opportunities in each.
 
-1. Research
+### 1. Research
 * Searchers: track down the maps and laws that define special land use/zoning areas and define the rules for developing them
 * Readers: read sections of the laws and answer comprehension questions about each area (e.g. does this area allow multi-family housing?)
 * Data analysts: crunch the numbers to answer questions like "what percentage of land in the county allows 4+ units by right?"
 
-2. Development
+### 2. Development
 * Mapmakers/GIS: Build an interactive online map of the data collected and created by the Research team (the Atlas).
 * Web developers: Build a website to host the map and serve as a hub for land use education and advocacy in the state.
 * UX designers: Guide users in learning about land use issues, exploring the Atlas, and getting involved.
 
-3. Education (coming soon)
+### 3. Education (coming soon)
 * Writers
 * Social media
 * Graphic designers
 
-4. Advocacy (coming soon)
+### 4. Advocacy (coming soon)
 * Speakers
 * Liaisons
 
