@@ -51,3 +51,25 @@ Where possible, the source of record is the Hawaii Statewide GIS Program, which 
 ### Miscellaneous
 * [Golf Courses](https://planning.hawaii.gov/gis/download-gis-data-expanded/#015)
 * [Introduction to Zoning & Land Use in Hawaii](https://www.planning.hawaiicounty.gov/resources/resources-references/zoning-land-use)
+
+# Data used to populate the map
+Source: 
+How to Make a Zoning Atlas:  
+V. CREATING THE MAP   
+A. FEATURES OF THE MAP  
+
+* Type of Zoning District
+* Full District Name
+* Jurisdiction
+* 1-Family Treatment, 2-Family Treatment, 3-Family Treatment, 4+-Family Treatment, 
+Accessory Dwelling Unit (ADU) Treatment
+* Elderly Housing District, 2-Family Elderly Housing Only, 3-Family Elderly Housing Only, 4+-Family Elderly Housing Only
+* 1-Family Min. Lot Size, 2-Family Min. Lot Size, 3-Family Min. Lot Size, 4+-Family Min. Lot Size
+* 1-Family Min. Unit Size, 2-Family Min. Unit Size, 3-Family Min. Unit Size, 4+-Family Min. Unit Size
+* ADU Employee or Family Occupancy Required
+* ADU Renter Occupancy Prohibited
+* ADU Owner Occupancy Required
+* ADU Elderly Only
+* ADU Max Size (% of Main Unit), ADU Max. Size (SF)
+* ADU Restricted to Only Primary Structure
+ 
