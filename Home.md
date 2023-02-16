@@ -16,8 +16,9 @@ We welcome volunteers with and without technical skills. Below are our 4 areas o
 
 ### 2. Development
 * Mapmakers/GIS: Build an interactive online map of the data collected and created by the Research team (the Atlas).
-* Web developers: Build a website to host the map and serve as a hub for land use education and advocacy in the state.
-* We are currently at capacity for UX designers and researchers
+* Web developers: Build a website to host the map and serve as a hub for land use education and advocacy in the state. 
+  * Contributors see [here](https://github.com/CodeforHawaii/Hawaii-Zoning-Atlas/blob/main/.github/CONTRIBUTING.md) and submit pull requests [here](https://github.com/CodeforHawaii/Hawaii-Zoning-Atlas/pulls)
+* We are currently at capacity for UX designers and researchers 
 
 ### 3. Education (coming soon)
 * Writers
