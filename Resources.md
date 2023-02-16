@@ -1,5 +1,3 @@
-# Resources
-
 ## `.md` templates for meeting notes and meeting agendas
 [Meeting agenda template](https://github.com/CodeforHawaii/Hawaii-Zoning-Atlas/files/10754215/agenda-template.md)
 <br>
