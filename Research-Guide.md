@@ -51,8 +51,11 @@ Where possible, the source of record is the Hawaii Statewide GIS Program, which 
 ### Miscellaneous
 * [Golf Courses](https://planning.hawaii.gov/gis/download-gis-data-expanded/#015)
 * [Introduction to Zoning & Land Use in Hawaii](https://www.planning.hawaiicounty.gov/resources/resources-references/zoning-land-use)
+* [Affordable Rental Housing Report-10 Year Plan](https://files.hawaii.gov/dbedt/op/spb/AffordableRentalHousingReport_10YearPlan.pdf)
+* [Neighborhood Board Handbook for Planning and Zoning](https://www.honolulu.gov/rep/site/nco/NB_Guide_Sept_2015.pdf)
+* [2023 Legislative Housing Priorities Presentation](https://youtu.be/spxWH3ffJlc)
 
-# Data used to populate the map
+### Data used to populate the map
 Source: 
 How to Make a Zoning Atlas:  
 V. CREATING THE MAP   
