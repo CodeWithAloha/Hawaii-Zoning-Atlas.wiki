@@ -15,13 +15,13 @@ Where possible, the source of record is the Hawaii Statewide GIS Program, which 
 * [Honolulu](https://geoportal.hawaii.gov/datasets/HiStateGIS::zoning-honolulu-zoning/about)
 * [Maui](https://geoportal.hawaii.gov/datasets/HiStateGIS::zoning-county-of-maui/about)
 * [Hawaii](https://geoportal.hawaii.gov/datasets/HiStateGIS::zoning-hawaii-county/about)
-* [Kauai](https://geoportal.hawaii.gov/datasets/HiStateGIS::general-plan-county-of-kauai/about)
+* [Kauai](https://kauaigis.maps.arcgis.com/apps/instant/sidebar/index.html?appid=0262efaf4c3b43fd97ed40f79ea632c0)
 
 ### Zoning/Land Use Codes
 * [Honolulu Land Use Ordinance](https://www.honolulu.gov/ocs/roh/193-site-ocs-cat/975-roh-chapter-21.html)
 * [Maui Zoning Ordinance](https://library.municode.com/hi/county_of_maui/codes/code_of_ordinances?nodeId=TIT19ZO)
 * [Hawaii Zoning](https://www.planning.hawaiicounty.gov/home/showpublisheddocument/302520/637846767849370000)
-* [Kauai Comprehensive Zoning Ordinance](https://qcode.us/codes/kauaicounty/view.php?topic=iv-8)
+* [Kauai Comprehensive Zoning Ordinance](https://ecode360.com/42666961#42666961)
 
 ### Zoning Overlays
 * [HCDA Districts](https://geoportal.hawaii.gov/datasets/HiStateGIS::hawaii-community-development-authority-hcda-districts/about)
